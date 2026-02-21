@@ -1,0 +1,15 @@
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.AssemblyInfoInputs.cache
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.AssemblyInfo.cs
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.csproj.CoreCompileInputs.cache
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.sourcelink.json
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\bin\Debug\net10.0\10DuagramasEjercicio.exe
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\bin\Debug\net10.0\10DuagramasEjercicio.deps.json
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\bin\Debug\net10.0\10DuagramasEjercicio.runtimeconfig.json
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\bin\Debug\net10.0\10DuagramasEjercicio.dll
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\bin\Debug\net10.0\10DuagramasEjercicio.pdb
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.dll
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\refint\10DuagramasEjercicio.dll
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.pdb
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\10DuagramasEjercicio.genruntimeconfig.cache
+C:\Users\Marco\Documents\Github\10DuagramasEjercicio\10DuagramasEjercicio\obj\Debug\net10.0\ref\10DuagramasEjercicio.dll
